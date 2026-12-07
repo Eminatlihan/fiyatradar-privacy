@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>FiyatRadar – Gizlilik Politikası</title>
+  <style>
+    :root {
+      --bg: #f8fafc;
+      --card: #ffffff;
+      --text: #0f172a;
+      --muted: #475569;
+      --border: #e2e8f0;
+      --accent: #2563eb;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      padding: 32px 16px;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      line-height: 1.65;
+      color: var(--text);
+      background-color: var(--bg);
+    }
+
+    .container {
+      max-width: 780px;
+      margin: 0 auto;
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 32px;
+    }
+
+    h1 {
+      margin-top: 0;
+      font-size: 1.8rem;
+      line-height: 1.3;
+    }
+
+    h2 {
+      margin-top: 28px;
+      margin-bottom: 10px;
+      font-size: 1.2rem;
+      border-bottom: 1px solid var(--border);
+      padding-bottom: 6px;
+    }
+
+    p, li {
+      color: var(--muted);
+      font-size: 0.98rem;
+    }
+
+    ul {
+      padding-left: 20px;
+    }
+
+    .meta {
+      font-size: 0.9rem;
+      color: var(--muted);
+      margin-bottom: 24px;
+    }
+
+    code {
+      background: #f1f5f9;
+      padding: 2px 6px;
+      border-radius: 4px;
+      font-size: 0.9em;
+      color: var(--text);
+    }
+
+    a {
+      color: var(--accent);
+      text-decoration: none;
+    }
+
+    a:hover {
+      text-decoration: underline;
+    }
+  </style>
+</head>
+<body>
+  <main class="container">
+    <h1>FiyatRadar Gizlilik Politikası</h1>
+    <div class="meta">Son Güncelleme: 7 Aralık 2026</div>
+
+    <p>
+      <strong>FiyatRadar</strong>, desteklenen e-ticaret mağazalarındaki ürünlerin fiyatlarını takip etmenize,
+      fiyat geçmişini görüntülemenize ve fiyat değişikliklerinden haberdar olmanıza yardımcı olan bir tarayıcı eklentisidir.
+      Gizliliğinize saygı duyuyoruz ve verilerinizi yalnızca eklentinin temel işlevlerini yerine getirmek için işleriz.
+    </p>
+
+    <h2>1. Hangi Veriler Saklanır ve Nerede Tutulur?</h2>
+    <p>
+      FiyatRadar, kullanıcı hesabı veya merkezi bir sunucu veritabanı kullanmaz. Takip ettiğiniz ürünlere ait bilgiler
+      yalnızca kendi tarayıcınızdaki yerel depolama alanında (<code>chrome.storage.local</code>) tutulur:
+    </p>
+    <ul>
+      <li>Takip edilen ürünlerin adı, ürün sayfası bağlantısı ve ürün görseli bağlantısı</li>
+      <li>Güncel fiyat bilgisi ve zaman damgalı fiyat geçmişi kayıtları</li>
+      <li>Eklentiye ait kullanıcı tercihleri ve bildirim/kontrol ayarları</li>
+    </ul>
+
+    <h2>2. Mağaza Sayfalarına Yapılan İstekler</h2>
+    <p>
+      FiyatRadar, arka plan süreçleri aracılığıyla yalnızca sizin takip listenizde bulunan veya açıkça etkileşime
+      girdiğiniz desteklenen mağaza sayfalarına yönelik fiyat kontrol istekleri gönderir. Amaç, ürünün güncel fiyatını
+      ve durumunu okuyarak yerel fiyat geçmişinizi güncellemek ve fiyat değişimlerinde sizi bilgilendirmektir.
+    </p>
+    <p>
+      Mağaza sayfalarına yapılan bu istekler sırasında elde edilen fiyat ve ürün verileri üçüncü parti reklam
+      ağlarıyla paylaşılmaz veya veri brokerlarına satılmaz.
+    </p>
+
+    <h2>3. Veri Paylaşımı ve Üçüncü Taraflar</h2>
+    <p>
+      Kişisel verileriniz satılmaz, kiralanmaz veya reklam amacıyla üçüncü taraflarla paylaşılmaz. Fiyat kontrolü
+      sırasında doğrudan ilgili e-ticaret sitesinin genel ürün sayfasına erişilir; tarayıcı oturum bilgileriniz veya
+      kişisel kimlik verileriniz eklenti geliştiricisine iletilmez.
+    </p>
+
+    <h2>4. Verilerin Saklanma Süresi ve Silinmesi</h2>
+    <p>
+      Verileriniz <code>chrome.storage.local</code> üzerinde siz silene veya eklentiyi kaldırana kadar saklanır.
+      Eklenti arayüzünden tek tek ürün silebilir, kayıtlı geçmişi temizleyebilir veya FiyatRadar'ı Chrome üzerinden
+      kaldırarak tüm yerel verileri kalıcı olarak silebilirsiniz.
+    </p>
+
+    <h2>5. Politika Değişiklikleri</h2>
+    <p>
+      Eklenti özelliklerinde veya yasal gereksinimlerde değişiklik olması durumunda bu gizlilik politikası
+      güncellenebilir. Güncel sürüm her zaman bu sayfada yayımlanır.
+    </p>
+
+    <h2>6. İletişim</h2>
+    <p>
+      Gizlilik politikası veya eklenti hakkında sorularınız için bizimle iletişime geçebilirsiniz:
+      <strong></strong> (veya GitHub deponuzdaki Issues bölümü üzerinden).
+    </p>
+  </main>
+</body>
+</html>
